@@ -6,6 +6,12 @@ Dans notre cas ces sessions sont nommées par défaut, ainsi il ne peut y avoir 
 ### Compilation
 PresentMon est compilée sur une machine Windows à l'aide de Visual Studio (dernière version utilisée - 2019).
 
+### Lister les sessions etw
+Il est possible de lister les sessions ouvertes sur le serveur avec la commande suivante:
+- logman query -ets
+
+Dans la liste des "Data Collector Set" si "PresentMon" apparait alors la session précédente de PresentMon est encore présente.
+
 ### Démarrage d'une session
 Le démarrage d'une session s'exécute de la manière suivante:
 
