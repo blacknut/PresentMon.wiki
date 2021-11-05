@@ -37,4 +37,10 @@ Codes de sortie:
 
 Attention cette commande ne permet que de stopper la session en cours. Elle ne redémarre pas une autre session ensuite.
 
+### Fichier de log
+Il est possible d'écrire des logs dans un fichier en ajoutant le paramètres "-log_file" à la ligne de commande.
+Ce fichier de log a pour objectif de s'assurer que les session ETW sont bien démarrées et arrêtées.
+
+Le nom du fichier doit OBLIGATOIREMENT se présenter de la manière suivante.
+- <path>\stream.<stream_id>.<presentmon.log>.
 
