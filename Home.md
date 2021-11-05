@@ -42,5 +42,8 @@ Il est possible d'écrire des logs dans un fichier en ajoutant le paramètres "-
 Ce fichier de log a pour objectif de s'assurer que les session ETW sont bien démarrées et arrêtées.
 
 Le nom du fichier doit OBLIGATOIREMENT se présenter de la manière suivante.
-- <path>\stream.<stream_id>.<presentmon.log>.
+`<path>\stream.<stream_id>.<presentmon.log>`
+- path est le chemin où le fichier sera écrit
+- stream_id est l'identifiant du stream qui sera inscrit dans le fichier de log
+- presentmon.log est le suffix utilisé dans la cadre de mushroom.
 
